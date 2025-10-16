@@ -1,6 +1,6 @@
 # TP Ingeniería
 
-Página web simple hecha con el framework [Astro](https://astro.build) empaquetada en [Docker](https://docker.com), para un trábajo práctico de la materia Ingeniería del Software.
+Página web simple hecha con el framework [Astro](https://astro.build) empaquetada en [Docker](https://docker.com), para un trabajo práctico de la materia Ingeniería del Software.
 
 - [TP Ingeniería](#tp-ingeniería)
   - [Desarrollo](#desarrollo)
